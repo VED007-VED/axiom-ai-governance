@@ -311,6 +311,32 @@ argus/
 
 Banks deploy AI in credit, fraud, and hiring, which are the areas the EU AI Act treats as high-risk or restricts. Teams that manage this in spreadsheets struggle to say which systems exist, what tier each falls into, and whether anyone is watching them. ARGUS explores what a governed inventory with grounded classification, monitoring and audit output could look like.
 
+
+
+
+
 ## License
 
 MIT License. See [LICENSE](LICENSE).
+
+## 📸 Project Screenshots
+
+### Application Screenshots
+
+![Screenshot 1](screenshots/Screenshot%202026-11-30%20105220.png)
+
+![Screenshot 2](screenshots/Screenshot%202026-11-30%20110024.png)
+
+![Screenshot 3](screenshots/Screenshot%202026-11-30%20110125.png)
+
+![Screenshot 4](screenshots/Screenshot%202026-11-30%20110148.png)
+
+![Screenshot 5](screenshots/Screenshot%202026-11-30%20110303.png)
+
+![Screenshot 6](screenshots/Screenshot%202026-12-03%20180510.png)
+
+![Screenshot 7](screenshots/Screenshot%202026-12-03%20180648.png)
+
+![Screenshot 8](screenshots/Screenshot%202026-12-03%20180805.png)
+
+![Screenshot 9](screenshots/Screenshot%202026-12-03%20180935.png)
